@@ -444,58 +444,6 @@ const hackathonItems = [
         stack: ["React 18", "Tailwind CSS", "Recharts", "Lucide React", "OPay Mini-Program", "Financial Modeling"],
         folderRef: "Desktop: budtrack",
         inquiryText: "Hi Poet Sony, I saw your BudTrack mini-program from the OPay Hackathon!"
-    },
-    {
-        id: "hack-6",
-        name: "PayStack Hackathon",
-        organizer: "PayStack / Stripe",
-        projectTitle: "Next-Gen Merchant Payments & Split Engine",
-        category: "upcoming",
-        standingBadge: "Registered & In Prep",
-        badgeStyle: "standingAmber",
-        standingRank: "Registered",
-        hasImage: false,
-        themeGradient: "linear-gradient(135deg, #f59e0b 0%, #d97706 100%)",
-        iconLetter: "P",
-        accentColor: "#f59e0b",
-        tagline: "High-throughput payment orchestration, automated split payouts, and developer tooling for African commerce.",
-        summary: "Registered and actively preparing for PayStack's developer challenge focusing on African marketplace settlements.",
-        description: "Currently architecting an advanced payment layer leveraging PayStack's developer APIs for instant sub-account disbursements, resilient webhook retries, and real-time reconciliation dashboards for multi-vendor African marketplaces.",
-        highlights: [
-            "Registered participant preparing for the upcoming sprint",
-            "Automated multi-party transaction splits and fee deductions",
-            "Event-driven webhook queue with automatic retry backoff",
-            "Developer-first SDK and interactive integration playground"
-        ],
-        tags: ["FinTech", "Payment Gateways", "Webhooks", "Node.js", "PostgreSQL", "Developer Tooling"],
-        folderRef: "Upcoming Sprint",
-        inquiryText: "Hi Poet Sony, let's connect regarding your upcoming PayStack Hackathon submission!"
-    },
-    {
-        id: "hack-7",
-        name: "Xylem Global Student Innovation Challenge",
-        organizer: "Xylem Watermark",
-        projectTitle: "Smart Hydrological Telemetry & Bio-Monitoring",
-        category: "upcoming",
-        standingBadge: "Challenge Pipeline",
-        badgeStyle: "standingBlue",
-        standingRank: "Pipeline",
-        hasImage: false,
-        themeGradient: "linear-gradient(135deg, #0284c7 0%, #0369a1 100%)",
-        iconLetter: "X",
-        accentColor: "#0284c7",
-        tagline: "IoT telemetry and predictive hydrological models addressing urban water security and contamination.",
-        summary: "Global research and innovation challenge addressing metropolitan water security through sensor telemetry.",
-        description: "In research and proposal formulation: combining Applied Physics sensor probes with edge telemetry to monitor water quality parameters (turbidity, pH, dissolved solids) in real time across urban distribution grids.",
-        highlights: [
-            "International innovation challenge pipeline entry",
-            "Applied Physics sensor integration with low-power wireless telemetry",
-            "Predictive contamination alerts and community dashboard alerts",
-            "Sustainable, climate-resilient water infrastructure modeling"
-        ],
-        stack: ["Applied Physics", "IoT Sensors", "Hydrology Modeling", "Telemetry", "Global Water Security"],
-        folderRef: "Research & Proposal",
-        inquiryText: "Hi Poet Sony, I'm interested in your Xylem Global Water Innovation submission!"
     }
 ];
 
@@ -760,12 +708,14 @@ const Works = () => {
                             >
                                 Awarded & Finalists ({hackathonItems.filter(h => h.category === 'finalist').length})
                             </button>
-                            <button 
-                                className={`filterBtn ${activeHackFilter === 'upcoming' ? 'active' : ''}`}
-                                onClick={() => setActiveHackFilter('upcoming')}
-                            >
-                                Upcoming & Pipeline ({hackathonItems.filter(h => h.category === 'upcoming').length})
-                            </button>
+                            {hackathonItems.filter(h => h.category === 'upcoming').length > 0 && (
+                                <button 
+                                    className={`filterBtn ${activeHackFilter === 'upcoming' ? 'active' : ''}`}
+                                    onClick={() => setActiveHackFilter('upcoming')}
+                                >
+                                    Upcoming & Pipeline ({hackathonItems.filter(h => h.category === 'upcoming').length})
+                                </button>
+                            )}
                         </div>
 
                         {/* Hackathon Cards Grid */}
