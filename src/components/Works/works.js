@@ -119,9 +119,9 @@ const commercialItems = [
         accentColor: "#c9313b",
         image: AmaosoImg,
         imageType: "web",
-        liveUrl: "https://amaoso.com/",
+        liveUrl: "https://amaoso.vercel.app/",
         summary: "Modern high-performance web platform, interactive solar lighting sizing estimator, and B2B procurement engine for Lagos Amaoso Solar Technology Co., Ltd.",
-        description: "Architected and engineered a cutting-edge web application for Lagos Amaoso Solar Technology Co., Ltd. (amaoso.com) to replace their legacy WordPress infrastructure. Built on React 19, TypeScript, Vite 8, and Tailwind CSS v4, the platform serves municipal contractors, estate developers, and international distributors with real-time luminaire filtering, a solar lighting sizing & diesel fuel savings calculator, automated multi-step RFQ generation, and direct WhatsApp engineering channels.",
+        description: "Architected and engineered a cutting-edge web application for Lagos Amaoso Solar Technology Co., Ltd. (amaoso.vercel.app) to replace their legacy WordPress infrastructure. Built on React 19, TypeScript, Vite 8, and Tailwind CSS v4, the platform serves municipal contractors, estate developers, and international distributors with real-time luminaire filtering, a solar lighting sizing & diesel fuel savings calculator, automated multi-step RFQ generation, and direct WhatsApp engineering channels.",
         deliverables: [
             "Interactive Solar Lighting Sizing & Diesel Savings Estimator",
             "Multi-category product catalog with technical datasheet inspector",
@@ -142,7 +142,6 @@ const commercialItems = [
         accentColor: "#10b981",
         image: OrdaImg,
         imageType: "web",
-        githubUrl: "https://github.com/poet-sony101",
         summary: "Full-stack digital storefront and ordering engine for Instagram and WhatsApp merchants with Paystack online payments and automated 1-tap WhatsApp dispatch.",
         description: "Architected and engineered Orda, a modern social commerce platform enabling Instagram and WhatsApp vendors to replace messy DM order taking with a single high-converting store link (/s/<store-name>). Built on Next.js 14, React, TypeScript, Prisma, and Tailwind CSS, the platform features instant public storefronts with slide-out cart drawers, verified Paystack gateway payments with server-side webhook reconciliation, automated 1-tap WhatsApp order forwarding with pre-formatted order manifests, and a real-time merchant operations dashboard tracking sales volume, fulfillment statuses, and inventory counts.",
         deliverables: [
@@ -213,7 +212,7 @@ const commercialItems = [
         image: StudyDeskImg,
         imageType: "web",
         liveUrl: "https://studyingdesk.vercel.app/",
-        githubUrl: "https://github.com/poet-sony101",
+        githubUrl: "https://github.com/poet-sony101/StudyDesk.git",
         summary: "Browser-native student planner, target CGPA predictor, and assignment tracker engineered with 100% client-side privacy and offline storage.",
         description: "Architected and developed StudyDesk (studyingdesk.vercel.app), a zero-dependency, browser-native academic command center for university students. Engineered in vanilla modern JavaScript (ES Modules), HTML5, and modern CSS3, the platform runs completely in the browser with zero server latency, instant local storage persistence, weighted 5.0 and 4.0 grading algorithms, live degree class projection, forward-looking target CGPA calculators, and encrypted JSON data backup/restore capabilities.",
         deliverables: [
@@ -235,7 +234,7 @@ const commercialItems = [
         accentColor: "#d4a373",
         image: EzeouguPortfolioImg,
         imageType: "web",
-        liveUrl: "https://ezeougu-portfolio.vercel.app/",
+        liveUrl: "https://ezeougu-j-portfolio.vercel.app/",
         summary: "Bespoke digital portfolio and interactive CV platform engineered for video editor and motion graphics designer Ezeougu Joshua Uchechukwu.",
         description: "Designed and engineered a distinctive personal brand platform for Lagos-based video editor and motion graphics designer Ezeougu Joshua Uchechukwu. Delivered in October 2026, the website features a tailored warm espresso and bronze palette, an interactive showcase of high-converting advertisements and 4K course series, downloadable authentic CV document integration, and a multi-channel booking funnel across WhatsApp, direct mail, and phone call.",
         deliverables: [
@@ -257,6 +256,8 @@ const commercialItems = [
         accentColor: "#ef4444",
         image: HedgeComputersImg,
         imageType: "web",
+        liveUrl: "https://hedge-computers.vercel.app/",
+        githubUrl: "https://github.com/poet-sony101/Hedge-Computers.git",
         summary: "Digital dealership platform and dynamic inventory engine for Computer Village's premier laptop and MacBook specialist.",
         description: "Architected and deployed a modern e-commerce web platform for Hedge Computers in Computer Village, Ikeja, Lagos. Built with Next.js 16, React 19, and Supabase, the platform empowers professionals, creators, and students to discover verified USA-used and brand-new laptops with an interactive multi-spec laptop finder, real-time inventory management, warranty verifications, and direct WhatsApp sales workflows.",
         deliverables: [
@@ -341,6 +342,7 @@ const commercialItems = [
         accentColor: "#8b5cf6",
         image: Portfolio3,
         imageType: "web",
+        liveUrl: "https://www.logoknox.com/",
         summary: "Digital experiences engineered to perform — high-converting agency portal for brand-focused creative solutions.",
         description: "A comprehensive digital agency web platform engineered for maximum client conversion. Features dynamic service catalogs, bundled combo pricing packages, interactive portfolio sampler carousels, and live client chat widgets.",
         deliverables: [
@@ -589,7 +591,7 @@ const Works = () => {
                         Selected works & <span className="gradient-text">digital projects</span>.
                     </h2>
                     <p className="sectionSubtitle">
-                        Explore real-world client platforms, commercial software products, and award-winning competitive hackathon solutions crafted by Poet Sony.
+                        Explore real-world client platforms, commercial software products, and competitive finalist hackathon solutions crafted by Poet Sony.
                     </p>
                 </div>
 
@@ -838,7 +840,7 @@ const Works = () => {
                                 className={`filterBtn ${activeHackFilter === 'finalist' ? 'active' : ''}`}
                                 onClick={() => setActiveHackFilter('finalist')}
                             >
-                                Awarded & Finalists ({hackathonItems.filter(h => h.category === 'finalist').length})
+                                Finalists & Standings ({hackathonItems.filter(h => h.category === 'finalist').length})
                             </button>
                             {hackathonItems.filter(h => h.category === 'upcoming').length > 0 && (
                                 <button 

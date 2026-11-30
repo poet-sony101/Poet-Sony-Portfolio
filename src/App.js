@@ -95,8 +95,8 @@ function App() {
                     <Skills />
                     <WaveDivider 
                         variant="circuit" 
-                        label="Hardware Engineering • Logic Board" 
-                        nodeAnnotation="IFEOTECH Diagnostics" 
+                        label="Hardware Engineering • Motherboard Diagnostics" 
+                        nodeAnnotation="Component Diagnostics" 
                     />
                     <Experience />
                     <WaveDivider 
@@ -107,8 +107,8 @@ function App() {
                     <Works />
                     <WaveDivider 
                         variant="quantum" 
-                        label="Quantum Convergence • 5 Awarded Hackathons" 
-                        nodeAnnotation="First-Principles" 
+                        label="Rapid Prototyping • 5 Innovation Challenges" 
+                        nodeAnnotation="Competitive Sprints" 
                     />
                     <Contact />
                 </>
