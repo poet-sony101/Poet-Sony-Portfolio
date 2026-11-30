@@ -18,6 +18,9 @@ import FatRoosterImg from '../../assets/fatrooster.png';
 import AvailableTechImg from '../../assets/available-tech.png';
 import SabiTradeImg from '../../assets/sabitrade.png';
 import StudyDeskImg from '../../assets/studydesk.png';
+import OrdaImg from '../../assets/orda.png';
+import RetweetImg from '../../assets/retweet.png';
+import ResumeMatcherImg from '../../assets/resume-matcher.png';
 import { 
     SparklesIcon, 
     ArrowUpRightIcon, 
@@ -119,6 +122,71 @@ const commercialItems = [
         ],
         tags: ["React 19", "TypeScript", "Vite", "Tailwind CSS v4", "Solar Sizing Engine", "B2B E-Commerce", "Web Performance"],
         inquiryText: "Hi Poet Sony, I saw the Amaoso Solar Technology platform in your portfolio and would like to build an industrial web platform!"
+    },
+    {
+        id: "comm-orda",
+        title: "Orda — Social Commerce Storefront & Paystack Checkout Platform",
+        subtitle: "Next.js 14, React, Prisma, Paystack Gateway & 1-Tap WhatsApp Dispatch",
+        category: "web",
+        categoryLabel: "Social Commerce • WhatsApp Storefront",
+        accentColor: "#10b981",
+        image: OrdaImg,
+        imageType: "web",
+        summary: "Full-stack digital storefront and ordering engine for Instagram and WhatsApp merchants with Paystack online payments and automated 1-tap WhatsApp dispatch.",
+        description: "Architected and engineered Orda, a modern social commerce platform enabling Instagram and WhatsApp vendors to replace messy DM order taking with a single high-converting store link (/s/<store-name>). Built on Next.js 14, React, TypeScript, Prisma, and Tailwind CSS, the platform features instant public storefronts with slide-out cart drawers, verified Paystack gateway payments with server-side webhook reconciliation, automated 1-tap WhatsApp order forwarding with pre-formatted order manifests, and a real-time merchant operations dashboard tracking sales volume, fulfillment statuses, and inventory counts.",
+        deliverables: [
+            "High-converting public storefronts (/s/<store-name>) with dynamic catalog filtering, inventory stock tracking, and slide-out cart drawer",
+            "Secure Paystack payment gateway integration with server-side webhook verification and transaction status guarantees",
+            "Automated 1-tap WhatsApp order dispatcher generating structured order items, customer location, and delivery payment proofs",
+            "Comprehensive vendor dashboard managing product variations, instant stock hides/deletions, and revenue metrics",
+            "Session-secured vendor authentication with JOSE/JWT and Prisma database persistence"
+        ],
+        tags: ["Next.js 14", "React", "TypeScript", "Prisma", "Tailwind CSS", "Paystack API", "WhatsApp Automation", "E-Commerce", "Social Commerce"],
+        inquiryText: "Hi Poet Sony, I saw Orda in your portfolio and would like to build an e-commerce / social commerce platform!"
+    },
+    {
+        id: "comm-retweet",
+        title: "ReTweet — Modern Microblogging Social Platform & Feed Architecture",
+        subtitle: "Next.js 14, React, TypeScript, Tailwind CSS, Threading & Optimistic Interactions",
+        category: "web",
+        categoryLabel: "Social Media • Microblogging Architecture",
+        accentColor: "#0ea5e9",
+        image: RetweetImg,
+        imageType: "web",
+        summary: "Feature-complete microblogging web application and social feed architecture featuring real-time post composition, optimistic reactions, discussion threads, and search.",
+        description: "Architected and developed ReTweet (retweet-frontend.vercel.app), a responsive microblogging web application and distributed social feed system built with Next.js 14 (App Router), TypeScript, and Tailwind CSS. Features dual 'For you' and 'Following' algorithmic feeds, dynamic post composer with character counter and image attachments, optimistic heart likes and retweet state updates, nested reply discussion threads (/tweet/[id]), comprehensive user profile views with follow/unfollow dynamics, saved bookmarks collections, dynamic user/hashtag search, and responsive mobile-first navigation.",
+        deliverables: [
+            "Dual-stream home feed ('For you' / 'Following') with optimistic interaction updates and relative timestamp telemetry",
+            "Rich post composer with dynamic character threshold indicators, emoji selector, and image upload previews",
+            "Nested discussion thread hierarchy with single-tweet detail views (/tweet/[id]) and authenticated reply cascades",
+            "Real-time search engine matching usernames, user handles, and tweet keyword occurrences",
+            "User profile architecture featuring customized header banners, following/follower counters, and tabbed post histories",
+            "Dedicated user saves and bookmarks feed with instant sidebar recall"
+        ],
+        tags: ["Next.js 14", "React", "TypeScript", "Tailwind CSS", "Lucide React", "Social Architecture", "Microblogging", "REST APIs"],
+        inquiryText: "Hi Poet Sony, I saw ReTweet in your portfolio and would like to build a social media / feed-based platform!"
+    },
+    {
+        id: "comm-resumematcher",
+        title: "Resume Matcher Pro — Privacy-First ATS Reverse-Engineering & Optimization Suite",
+        subtitle: "Node.js, Express, React, Vite, Tailwind CSS, Multi-Format PDF/DOCX Parsing & ATS Scoring",
+        category: "web",
+        categoryLabel: "Developer SaaS • AI/NLP Career Tool",
+        accentColor: "#6366f1",
+        image: ResumeMatcherImg,
+        imageType: "web",
+        summary: "Privacy-first desktop & web ATS reverse-engineering platform that analyzes candidate resumes against job descriptions, computes multi-dimensional match scores, and audits keyword gaps.",
+        description: "Architected and built Resume Matcher Pro, an enhanced, privacy-first alternative to resumematcher.fyi that runs with zero external cloud dependencies. Built with Node.js, Express, React, Vite, and Tailwind CSS, the platform reverse-engineers modern Applicant Tracking Systems (ATS) by ingesting multi-format resumes (PDF, DOCX) and Job Descriptions. Computes real-time multi-dimensional match scores across hard skills, soft skills, seniority alignment, and formatting health; features a smart semantic canonical mapper that resolves synonyms (e.g. k8s ↔ Kubernetes, Postgres ↔ PostgreSQL); audits formatting vulnerabilities; and generates high-converting bullet points following Google's XYZ formula (Accomplished [X] as measured by [Y] by doing [Z]).",
+        deliverables: [
+            "Multi-format resume ingest engine parsing complex PDF layouts and Word documents (.docx) with 100% local data privacy",
+            "Real-time multi-dimensional ATS scoring breakdown evaluating hard skills, soft skills, seniority, and formatting health",
+            "Synonym-aware semantic keyword mapping bridging acronyms and tool variants across technical domains",
+            "Interactive live editor allowing candidates to modify text and observe real-time score improvements",
+            "Google XYZ formula bullet point enhancer transforming passive experience entries into high-impact metric achievements",
+            "Automated ATS health auditor detecting multi-column tables, unparseable headers, and font irregularities"
+        ],
+        tags: ["Node.js", "Express", "React", "Vite", "Tailwind CSS", "PDF Parsing", "NLP", "ATS Optimization", "Career Tech"],
+        inquiryText: "Hi Poet Sony, I saw Resume Matcher Pro in your portfolio and would like to build an NLP / document parsing application!"
     },
     {
         id: "comm-studydesk",

@@ -31,7 +31,10 @@ const clientList = [
     { id: '17', name: "Ezeougu's J Portfolio", services: 'Personal Brand & Digital CV Portal' },
     { id: '18', name: 'Available Tech (Founder & CEO)', services: 'Tech Sourcing & Device Catalog Platform' },
     { id: '19', name: 'SabiTrade (Founder & CEO)', services: 'Vocational EdTech & Local Gig Marketplace' },
-    { id: '20', name: 'StudyDesk', services: 'Browser-Native Student Academic & CGPA Platform' }
+    { id: '20', name: 'StudyDesk', services: 'Browser-Native Student Academic & CGPA Platform' },
+    { id: '21', name: 'Orda', services: 'Social Commerce & WhatsApp Storefront Platform' },
+    { id: '22', name: 'ReTweet', services: 'Microblogging & Social Feed Architecture' },
+    { id: '23', name: 'Resume Matcher Pro', services: 'Privacy-First ATS Optimization & Scoring Suite' }
 ];
 
 const Contact = () => {

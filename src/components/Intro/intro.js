@@ -98,8 +98,8 @@ const Intro = ({ onNavigate }) => {
                     {/* Metric Highlights */}
                     <div className="heroMetrics">
                         <div className="metricItem">
-                            <span className="metricValue">18+</span>
-                            <span className="metricLabel">Clients Served</span>
+                            <span className="metricValue">20+</span>
+                            <span className="metricLabel">Clients & Products</span>
                         </div>
                         <div className="metricDivider"></div>
                         <div className="metricItem">
