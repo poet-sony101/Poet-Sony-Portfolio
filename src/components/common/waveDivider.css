@@ -1,0 +1,139 @@
+.waveDividerWrapper {
+    position: relative;
+    width: 100%;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: -1.25rem 0;
+    z-index: 5;
+    pointer-events: none;
+    overflow: visible;
+}
+
+.waveSvg {
+    width: 100%;
+    height: 100%;
+    display: block;
+    overflow: visible;
+    opacity: 0.75;
+    transition: opacity 0.3s ease;
+}
+
+.waveDividerWrapper:hover .waveSvg {
+    opacity: 0.95;
+}
+
+.wavePathPrimary {
+    stroke-linecap: round;
+}
+
+.wavePathSecondary {
+    animation: secondaryWaveDash 24s linear infinite;
+}
+
+@keyframes secondaryWaveDash {
+    from {
+        stroke-dashoffset: 0;
+    }
+    to {
+        stroke-dashoffset: -120;
+    }
+}
+
+/* Center Harmonic Interference Node */
+.waveNodeCenter {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    pointer-events: auto;
+    z-index: 6;
+}
+
+.waveNodeGlowDot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    position: relative;
+    flex-shrink: 0;
+    transition: all 0.3s ease;
+}
+
+.waveNodeGlowDot::after {
+    content: '';
+    position: absolute;
+    inset: -2px;
+    border-radius: 50%;
+    background: inherit;
+    animation: wave-node-pulse 2.5s infinite ease-out;
+    opacity: 0.6;
+}
+
+@keyframes wave-node-pulse {
+    0% { transform: scale(1); opacity: 0.8; }
+    100% { transform: scale(2.8); opacity: 0; }
+}
+
+.waveNodePill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.2rem 0.65rem;
+    border-radius: 9999px;
+    background: rgba(13, 17, 30, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: #94a3b8;
+    letter-spacing: 0.02em;
+    transition: all 0.25s ease;
+    cursor: default;
+    user-select: none;
+    box-shadow: 0 4px 15px -3px rgba(0, 0, 0, 0.5);
+}
+
+.waveNodePill:hover {
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.25);
+    background: rgba(18, 24, 42, 0.95);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px -3px rgba(0, 0, 0, 0.7);
+}
+
+.waveSymbol {
+    color: var(--primary-light);
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.waveAnnotation {
+    color: var(--accent-cyan);
+    font-size: 0.68rem;
+    font-family: monospace;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 0.05rem 0.35rem;
+    border-radius: 4px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+@media screen and (max-width: 768px) {
+    .waveDividerWrapper {
+        height: 36px;
+        margin: -0.75rem 0;
+    }
+
+    .waveAnnotation {
+        display: none;
+    }
+
+    .waveNodePill {
+        font-size: 0.68rem;
+        padding: 0.15rem 0.5rem;
+    }
+}

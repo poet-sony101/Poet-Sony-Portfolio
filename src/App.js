@@ -8,6 +8,7 @@ import Contact from "./components/Contact/contact";
 import Footer from "./components/Footer/footer";
 import About from "./components/About/about";
 import Blog from "./components/Blog/blog";
+import WaveDivider from "./components/common/WaveDivider";
 import { scroller } from 'react-scroll';
 
 function App() {
@@ -86,9 +87,29 @@ function App() {
             ) : (
                 <>
                     <Intro onNavigate={navigateTo} />
+                    <WaveDivider 
+                        variant="harmonic" 
+                        label="Applied Physics • Wave Mechanics" 
+                        nodeAnnotation="ψ(x) = A·sin(kx)" 
+                    />
                     <Skills />
+                    <WaveDivider 
+                        variant="circuit" 
+                        label="Hardware Engineering • Logic Board" 
+                        nodeAnnotation="IFEOTECH Diagnostics" 
+                    />
                     <Experience />
+                    <WaveDivider 
+                        variant="systems" 
+                        label="Commercial Architecture • 3 Founder Ventures" 
+                        nodeAnnotation="CEO Telemetry" 
+                    />
                     <Works />
+                    <WaveDivider 
+                        variant="quantum" 
+                        label="Quantum Convergence • 5 Awarded Hackathons" 
+                        nodeAnnotation="First-Principles" 
+                    />
                     <Contact />
                 </>
             )}
