@@ -40,6 +40,11 @@ html {
 
 body {
   background-color: var(--bg-dark);
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.022) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.022) 1px, transparent 1px);
+  background-size: 48px 48px;
+  background-attachment: fixed;
   color: var(--text-main);
   font-family: var(--font-main);
   line-height: 1.6;
@@ -137,14 +142,16 @@ button {
   box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
   transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), 
               border-color 0.3s ease, 
-              box-shadow 0.3s ease,
+              box-shadow 0.3s ease, 
               background 0.3s ease;
+  position: relative;
 }
 
 .glass-card:hover {
-  border-color: var(--border-hover);
+  border-color: rgba(139, 92, 246, 0.45);
   background: var(--bg-card-hover);
-  box-shadow: 0 16px 40px -12px rgba(139, 92, 246, 0.2);
+  box-shadow: 0 16px 40px -12px rgba(139, 92, 246, 0.22),
+              0 0 25px -5px rgba(6, 182, 212, 0.15);
 }
 
 /* Gradient Text */

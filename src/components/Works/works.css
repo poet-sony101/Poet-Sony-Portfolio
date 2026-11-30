@@ -235,6 +235,55 @@
     border-bottom: 1px solid rgba(255, 255, 255, 0.05);
 }
 
+.cardHeaderLeft {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+}
+
+.liveProductionPill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.15rem 0.55rem;
+    border-radius: 9999px;
+    background: rgba(16, 185, 129, 0.12);
+    border: 1px solid rgba(16, 185, 129, 0.35);
+    color: #34d399;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    box-shadow: 0 0 12px rgba(16, 185, 129, 0.2);
+}
+
+.modalLivePill {
+    margin-left: 0.5rem;
+}
+
+.livePulseDot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #10b981;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.livePulseDot::after {
+    content: '';
+    position: absolute;
+    inset: -2px;
+    border-radius: 50%;
+    background: rgba(16, 185, 129, 0.6);
+    animation: live-pulse-ring 2s infinite ease-out;
+}
+
+@keyframes live-pulse-ring {
+    0% { transform: scale(1); opacity: 0.9; }
+    100% { transform: scale(2.6); opacity: 0; }
+}
+
 .windowDots {
     display: flex;
     align-items: center;
@@ -540,6 +589,58 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.cardFooterActions {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    flex-wrap: wrap;
+}
+
+.projectLiveLink {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.32rem 0.7rem;
+    border-radius: 9999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #60a5fa;
+    background: rgba(59, 130, 246, 0.1);
+    border: 1px solid rgba(59, 130, 246, 0.3);
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.projectLiveLink:hover {
+    background: #3b82f6;
+    color: #ffffff;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 14px -2px rgba(59, 130, 246, 0.5);
+}
+
+.projectGithubLink {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.32rem 0.7rem;
+    border-radius: 9999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #e2e8f0;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.projectGithubLink:hover {
+    background: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+    transform: translateY(-1px);
 }
 
 .projectActionLink {
@@ -895,6 +996,49 @@
     padding-top: 1rem;
     border-top: 1px solid rgba(255, 255, 255, 0.06);
     flex-wrap: wrap;
+}
+
+.modalLiveBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.75rem 1.5rem;
+    border-radius: 9999px;
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-decoration: none;
+    box-shadow: 0 4px 18px -3px rgba(37, 99, 235, 0.5);
+    transition: all 0.25s ease;
+}
+
+.modalLiveBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px -4px rgba(37, 99, 235, 0.7);
+    filter: brightness(1.1);
+}
+
+.modalGithubBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.75rem 1.4rem;
+    border-radius: 9999px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 0.92rem;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.modalGithubBtn:hover {
+    background: rgba(255, 255, 255, 0.16);
+    border-color: rgba(255, 255, 255, 0.3);
+    color: #ffffff;
+    transform: translateY(-2px);
 }
 
 .modalPrimaryBtn {

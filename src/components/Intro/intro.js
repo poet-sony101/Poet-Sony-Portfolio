@@ -1,6 +1,7 @@
 import React from 'react';
 import './intro.css';
 import profileImg from '../../assets/image.png';
+import PhysicsVisualizer from './PhysicsVisualizer';
 import { Link } from 'react-scroll';
 import { 
     WhatsAppIcon, 
@@ -16,6 +17,7 @@ import {
 const Intro = ({ onNavigate }) => {
     return (
         <section id="intro" className="introSection">
+            <PhysicsVisualizer />
             <div className="introContainer">
                 {/* Left Column: Hero Copy & Actions */}
                 <div className="introContent">

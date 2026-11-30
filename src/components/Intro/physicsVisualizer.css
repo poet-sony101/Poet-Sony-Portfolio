@@ -1,0 +1,88 @@
+.physicsVisualizerContainer {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: auto;
+    z-index: 1;
+}
+
+.physicsCanvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.75;
+    pointer-events: none;
+    transition: opacity 0.5s ease;
+}
+
+.physicsVisualizerContainer:hover .physicsCanvas {
+    opacity: 0.95;
+}
+
+/* Interactive Physics HUD Badge */
+.physicsHudBadge {
+    position: absolute;
+    bottom: 1rem;
+    right: 2rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.35rem 0.85rem;
+    border-radius: 9999px;
+    background: rgba(13, 17, 30, 0.75);
+    border: 1px solid rgba(139, 92, 246, 0.3);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    font-size: 0.75rem;
+    color: #cbd5e1;
+    z-index: 3;
+    pointer-events: auto;
+    box-shadow: 0 4px 20px -4px rgba(0, 0, 0, 0.5), 0 0 15px -3px rgba(139, 92, 246, 0.25);
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    user-select: none;
+}
+
+.physicsHudBadge strong {
+    color: var(--primary-light);
+    font-weight: 600;
+}
+
+.physicsHudBadge:hover {
+    border-color: rgba(6, 182, 212, 0.6);
+    background: rgba(18, 24, 42, 0.9);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 25px -4px rgba(6, 182, 212, 0.35);
+}
+
+.physicsHudDot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #06b6d4;
+    box-shadow: 0 0 8px #06b6d4;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.physicsHudDot::after {
+    content: '';
+    position: absolute;
+    inset: -2px;
+    border-radius: 50%;
+    background: rgba(6, 182, 212, 0.5);
+    animation: hud-pulse 2s infinite ease-out;
+}
+
+@keyframes hud-pulse {
+    0% { transform: scale(1); opacity: 0.8; }
+    100% { transform: scale(2.5); opacity: 0; }
+}
+
+@media screen and (max-width: 768px) {
+    .physicsHudBadge {
+        display: none;
+    }
+}

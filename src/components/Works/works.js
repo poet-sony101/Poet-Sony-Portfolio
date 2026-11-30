@@ -30,7 +30,9 @@ import {
     CheckIcon, 
     BriefcaseIcon, 
     TrophyIcon, 
-    RocketIcon 
+    RocketIcon,
+    ExternalLinkIcon,
+    GitHubIcon
 } from '../common/Icons';
 
 /* Commercial & Client Works */
@@ -44,6 +46,9 @@ const commercialItems = [
         accentColor: "#3b82f6",
         image: AvailableTechImg,
         imageType: "web",
+        liveUrl: "https://available-tech.vercel.app/",
+        isLiveFounder: true,
+        statusBadge: "Live Production",
         summary: "Founded and engineered by Poet Sony as CEO, Available Tech is Computer Village's premier digital technology catalog, daily market pricing engine, and WhatsApp inquiry platform.",
         description: "Founded and executive-led by Oluwaniyi Amao (Poet Sony) as CEO, Available Tech (available-tech.vercel.app) is Computer Village Ikeja's premier modern technology sourcing and device catalog company. Architected the platform from the ground up with Next.js 16.2, React 19, TypeScript, and Tailwind CSS v4, delivering an Apple-inspired dark/light interface showcasing brand-new and pristine UK-used MacBooks, laptops, iPhones, and Android flagships with daily real-time market rate alignment, instant brand filtering, zero-config cloud storage persistence, and automated WhatsApp procurement routing with pre-filled device configurations.",
         deliverables: [
@@ -66,6 +71,9 @@ const commercialItems = [
         accentColor: "#ea580c",
         image: SabiTradeImg,
         imageType: "web",
+        liveUrl: "https://sabi-trade.vercel.app/",
+        isLiveFounder: true,
+        statusBadge: "Live Production",
         summary: "Founded and executive-led by Poet Sony as CEO, SabiTrade is Nigeria's premier mobile-first vocational education and localized trade gig engine empowering youth with practical mastery and verified credentials.",
         description: "Founded and executive-led by Oluwaniyi Amao (Poet Sony) as CEO, SabiTrade (sabi-trade.vercel.app) is an offline-first vocational training and localized trade apprenticeship ecosystem built on Next.js 16 (App Router), React 19, TypeScript, and Tailwind CSS v4. Engineered to bridge youth employment and vocational skills across Nigeria with lightweight interactive lessons in English and Pidgin NG that run 100% offline, verifiable digital trade skill badges, and direct WhatsApp job-matching telemetry connecting verified local artisans to paying neighborhood gigs.",
         deliverables: [
@@ -87,6 +95,7 @@ const commercialItems = [
         accentColor: "#f97316",
         image: FatRoosterImg,
         imageType: "web",
+        liveUrl: "https://instagram.com/fatrooster.ng",
         summary: "High-performance digital storefront, interactive culinary menu, and automated multi-location order dispatch platform for Fat Rooster Lagos.",
         description: "Architected and engineered the modern digital ordering platform for Fat Rooster (@fatrooster.ng), Lagos' premier culinary spot for crispy chicken & chips, spicy peppered wings, and wood-fired pizzas across Richmond Estate (Ikate Lekki) and Sol Beach (Elegushi Gate 2). Built with Next.js 16, React 19, TypeScript, and Tailwind CSS v4, the platform features instant menu filtering, real-time search, customizable spice-level selectors, an interactive slide-out cart drawer, and automated checkout routing directly to WhatsApp dispatch and third-party delivery partners (Mano & Glovo).",
         deliverables: [
@@ -110,6 +119,7 @@ const commercialItems = [
         accentColor: "#c9313b",
         image: AmaosoImg,
         imageType: "web",
+        liveUrl: "https://amaoso.com/",
         summary: "Modern high-performance web platform, interactive solar lighting sizing estimator, and B2B procurement engine for Lagos Amaoso Solar Technology Co., Ltd.",
         description: "Architected and engineered a cutting-edge web application for Lagos Amaoso Solar Technology Co., Ltd. (amaoso.com) to replace their legacy WordPress infrastructure. Built on React 19, TypeScript, Vite 8, and Tailwind CSS v4, the platform serves municipal contractors, estate developers, and international distributors with real-time luminaire filtering, a solar lighting sizing & diesel fuel savings calculator, automated multi-step RFQ generation, and direct WhatsApp engineering channels.",
         deliverables: [
@@ -132,6 +142,7 @@ const commercialItems = [
         accentColor: "#10b981",
         image: OrdaImg,
         imageType: "web",
+        githubUrl: "https://github.com/poet-sony101",
         summary: "Full-stack digital storefront and ordering engine for Instagram and WhatsApp merchants with Paystack online payments and automated 1-tap WhatsApp dispatch.",
         description: "Architected and engineered Orda, a modern social commerce platform enabling Instagram and WhatsApp vendors to replace messy DM order taking with a single high-converting store link (/s/<store-name>). Built on Next.js 14, React, TypeScript, Prisma, and Tailwind CSS, the platform features instant public storefronts with slide-out cart drawers, verified Paystack gateway payments with server-side webhook reconciliation, automated 1-tap WhatsApp order forwarding with pre-formatted order manifests, and a real-time merchant operations dashboard tracking sales volume, fulfillment statuses, and inventory counts.",
         deliverables: [
@@ -153,6 +164,8 @@ const commercialItems = [
         accentColor: "#0ea5e9",
         image: RetweetImg,
         imageType: "web",
+        liveUrl: "https://retweet-frontend.vercel.app/",
+        githubUrl: "https://github.com/poet-sony101/ReTweet.git",
         summary: "Feature-complete microblogging web application and social feed architecture featuring real-time post composition, optimistic reactions, discussion threads, and search.",
         description: "Architected and developed ReTweet (retweet-frontend.vercel.app), a responsive microblogging web application and distributed social feed system built with Next.js 14 (App Router), TypeScript, and Tailwind CSS. Features dual 'For you' and 'Following' algorithmic feeds, dynamic post composer with character counter and image attachments, optimistic heart likes and retweet state updates, nested reply discussion threads (/tweet/[id]), comprehensive user profile views with follow/unfollow dynamics, saved bookmarks collections, dynamic user/hashtag search, and responsive mobile-first navigation.",
         deliverables: [
@@ -175,6 +188,7 @@ const commercialItems = [
         accentColor: "#6366f1",
         image: ResumeMatcherImg,
         imageType: "web",
+        githubUrl: "https://github.com/poet-sony101/Resume-Matcher-Pro.git",
         summary: "Privacy-first desktop & web ATS reverse-engineering platform that analyzes candidate resumes against job descriptions, computes multi-dimensional match scores, and audits keyword gaps.",
         description: "Architected and built Resume Matcher Pro, an enhanced, privacy-first alternative to resumematcher.fyi that runs with zero external cloud dependencies. Built with Node.js, Express, React, Vite, and Tailwind CSS, the platform reverse-engineers modern Applicant Tracking Systems (ATS) by ingesting multi-format resumes (PDF, DOCX) and Job Descriptions. Computes real-time multi-dimensional match scores across hard skills, soft skills, seniority alignment, and formatting health; features a smart semantic canonical mapper that resolves synonyms (e.g. k8s ↔ Kubernetes, Postgres ↔ PostgreSQL); audits formatting vulnerabilities; and generates high-converting bullet points following Google's XYZ formula (Accomplished [X] as measured by [Y] by doing [Z]).",
         deliverables: [
@@ -197,6 +211,8 @@ const commercialItems = [
         accentColor: "#3b82f6",
         image: StudyDeskImg,
         imageType: "web",
+        liveUrl: "https://studyingdesk.vercel.app/",
+        githubUrl: "https://github.com/poet-sony101",
         summary: "Browser-native student planner, target CGPA predictor, and assignment tracker engineered with 100% client-side privacy and offline storage.",
         description: "Architected and developed StudyDesk (studyingdesk.vercel.app), a zero-dependency, browser-native academic command center for university students. Engineered in vanilla modern JavaScript (ES Modules), HTML5, and modern CSS3, the platform runs completely in the browser with zero server latency, instant local storage persistence, weighted 5.0 and 4.0 grading algorithms, live degree class projection, forward-looking target CGPA calculators, and encrypted JSON data backup/restore capabilities.",
         deliverables: [
@@ -218,6 +234,7 @@ const commercialItems = [
         accentColor: "#d4a373",
         image: EzeouguPortfolioImg,
         imageType: "web",
+        liveUrl: "https://ezeougu-portfolio.vercel.app/",
         summary: "Bespoke digital portfolio and interactive CV platform engineered for video editor and motion graphics designer Ezeougu Joshua Uchechukwu.",
         description: "Designed and engineered a distinctive personal brand platform for Lagos-based video editor and motion graphics designer Ezeougu Joshua Uchechukwu. Delivered in October 2026, the website features a tailored warm espresso and bronze palette, an interactive showcase of high-converting advertisements and 4K course series, downloadable authentic CV document integration, and a multi-channel booking funnel across WhatsApp, direct mail, and phone call.",
         deliverables: [
@@ -260,6 +277,9 @@ const commercialItems = [
         accentColor: "#e50914",
         image: FubboxImg,
         imageType: "web",
+        liveUrl: "https://fubbox.com/",
+        isLiveFounder: true,
+        statusBadge: "Active Founder Venture",
         summary: "Founded and engineered by Poet Sony as CEO, Fubbox is Nigeria's premier grocery & kitchen essentials subscription platform delivering customized staple bundles to homes across Lagos.",
         description: "Founded and led by Oluwaniyi Amao (Poet Sony) as CEO, Fubbox (formerly StoqBox) is Nigeria's pioneering staple grocery and kitchen essential subscription platform. Engineered with a responsive modular architecture, Fubbox enables households and businesses to build personalized staple grocery boxes or choose pre-curated monthly bundles with automated recurring deliveries. Features dynamic cart state management, Save & Pay installment plans, offline-first PWA architecture, and live dispatch telemetry dashboards.",
         deliverables: [
@@ -388,6 +408,7 @@ const hackathonItems = [
         image: HackathonThumbnail,
         imageType: "web",
         accentColor: "#f59e0b",
+        githubUrl: "https://github.com/poet-sony101",
         tagline: "High-CTR AI thumbnail generation platform engineered on Monad's high-throughput ecosystem.",
         summary: "AI thumbnail generation platform designed for creators, digital marketers, and video editors to create high-converting thumbnails in seconds.",
         description: "Built during the high-intensity Monad Blitz Lagos hackathon. Thumbn(AI)l solves the creator bottleneck by utilizing structured prompt styling, multi-aspect ratio rendering (16:9, 1:1, 9:16), dynamic aesthetic themes, and tailored color schemes to generate viral video thumbnails instantly.",
@@ -416,6 +437,7 @@ const hackathonItems = [
         themeGradient: "linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%)",
         iconLetter: "U",
         accentColor: "#3b82f6",
+        githubUrl: "https://github.com/poet-sony101/UniConnect",
         tagline: "Real-time academic peer network & campus collaboration ecosystem for university students.",
         summary: "Campus academic connectivity engine uniting student communities, study pods, and departmental resource sharing.",
         description: "Campus communication and academic resources often remain trapped in disjointed messaging threads. Built UNICONNECT to bridge student peers with real-time websocket messaging, departmental hubs, collaborative study rooms, and campus opportunities. Competed and secured 4th place overall in the Physical & Earth Science Students' Association (PESSA) Innovation Challenge.",
@@ -444,6 +466,7 @@ const hackathonItems = [
         themeGradient: "linear-gradient(135deg, #06b6d4 0%, #0284c7 100%)",
         iconLetter: "U2",
         accentColor: "#06b6d4",
+        githubUrl: "https://github.com/poet-sony101/UniConnect",
         tagline: "High-concurrency distributed campus collaboration architecture with real-time sockets.",
         summary: "High-concurrency distributed campus collaboration platform built to withstand university exam period traffic.",
         description: "The second-generation evolution of UNICONNECT developed during the SEES 2026 Engineering Hackathon. Rebuilt with React 19, Tailwind CSS v4, and distributed backend state handling for instant room synchronization and minimal latency under peak concurrent student load.",
@@ -500,6 +523,7 @@ const hackathonItems = [
         themeGradient: "linear-gradient(135deg, #8b5cf6 0%, #6366f1 100%)",
         iconLetter: "B",
         accentColor: "#8b5cf6",
+        githubUrl: "https://github.com/poet-sony101",
         tagline: "AI-powered personal finance, cash-flow pulse gauge, and wealth-education mini-program for Gen Z & Gen Alpha.",
         summary: "AI-powered personal finance and wealth-education mini-program designed for OPay's next-generation digital banking app.",
         description: "Engineered BudTrack as an interactive OPay mini-program targeting Nigeria's Gen Z and Gen Alpha. Features a signature 'Cash-Flow Pulse' velocity gauge, real-time spending insights via Recharts, a micro-investment marketplace (T-Bills, index funds), and gamified financial literacy quests.",
@@ -632,10 +656,18 @@ const Works = () => {
                                 >
                                     {/* Browser Mockup Header */}
                                     <div className="cardHeaderBar">
-                                        <div className="windowDots">
-                                            <span className="dot dotRed"></span>
-                                            <span className="dot dotYellow"></span>
-                                            <span className="dot dotGreen"></span>
+                                        <div className="cardHeaderLeft">
+                                            <div className="windowDots">
+                                                <span className="dot dotRed"></span>
+                                                <span className="dot dotYellow"></span>
+                                                <span className="dot dotGreen"></span>
+                                            </div>
+                                            {project.isLiveFounder && (
+                                                <span className="liveProductionPill">
+                                                    <span className="livePulseDot"></span>
+                                                    <span>{project.statusBadge || "Live Production"}</span>
+                                                </span>
+                                            )}
                                         </div>
                                         <span 
                                             className="projectCategoryPill"
@@ -697,14 +729,44 @@ const Works = () => {
                                         </div>
 
                                         <div className="cardFooter">
-                                            <button 
-                                                type="button"
-                                                className="projectActionLink modalTrigger"
-                                                onClick={() => setSelectedProject(project)}
-                                            >
-                                                <span>Case Details</span>
-                                                <ArrowUpRightIcon size={14} />
-                                            </button>
+                                            <div className="cardFooterActions">
+                                                <button 
+                                                    type="button"
+                                                    className="projectActionLink modalTrigger"
+                                                    onClick={() => setSelectedProject(project)}
+                                                >
+                                                    <span>Case Details</span>
+                                                    <ArrowUpRightIcon size={14} />
+                                                </button>
+
+                                                {project.liveUrl && (
+                                                    <a 
+                                                        href={project.liveUrl}
+                                                        target="_blank" 
+                                                        rel="noreferrer" 
+                                                        className="projectLiveLink"
+                                                        title="Launch live platform"
+                                                        onClick={(e) => e.stopPropagation()}
+                                                    >
+                                                        <ExternalLinkIcon size={13} />
+                                                        <span>Live Demo</span>
+                                                    </a>
+                                                )}
+
+                                                {project.githubUrl && !project.liveUrl && (
+                                                    <a 
+                                                        href={project.githubUrl}
+                                                        target="_blank" 
+                                                        rel="noreferrer" 
+                                                        className="projectGithubLink"
+                                                        title="View GitHub repository"
+                                                        onClick={(e) => e.stopPropagation()}
+                                                    >
+                                                        <GitHubIcon size={13} />
+                                                        <span>Code</span>
+                                                    </a>
+                                                )}
+                                            </div>
 
                                             <a 
                                                 href={`https://wa.me/+2349159767637?text=${encodeURIComponent(project.inquiryText)}`}
@@ -712,8 +774,9 @@ const Works = () => {
                                                 rel="noreferrer" 
                                                 className="projectChatLink"
                                                 title="Inquire about this project"
+                                                onClick={(e) => e.stopPropagation()}
                                             >
-                                                <WhatsAppIcon size={16} />
+                                                <WhatsAppIcon size={15} />
                                                 <span>Inquire</span>
                                             </a>
                                         </div>
@@ -865,14 +928,30 @@ const Works = () => {
                                         </div>
 
                                         <div className="cardFooter">
-                                            <button 
-                                                type="button"
-                                                className="projectActionLink modalTrigger"
-                                                onClick={() => setSelectedProject(hack)}
-                                            >
-                                                <span>Solution Breakdown</span>
-                                                <ArrowUpRightIcon size={14} />
-                                            </button>
+                                            <div className="cardFooterActions">
+                                                <button 
+                                                    type="button"
+                                                    className="projectActionLink modalTrigger"
+                                                    onClick={() => setSelectedProject(hack)}
+                                                >
+                                                    <span>Solution Breakdown</span>
+                                                    <ArrowUpRightIcon size={14} />
+                                                </button>
+
+                                                {hack.githubUrl && (
+                                                    <a 
+                                                        href={hack.githubUrl}
+                                                        target="_blank" 
+                                                        rel="noreferrer" 
+                                                        className="projectGithubLink"
+                                                        title="View repository on GitHub"
+                                                        onClick={(e) => e.stopPropagation()}
+                                                    >
+                                                        <GitHubIcon size={13} />
+                                                        <span>Code</span>
+                                                    </a>
+                                                )}
+                                            </div>
 
                                             <a 
                                                 href={`https://wa.me/+2349159767637?text=${encodeURIComponent(hack.inquiryText)}`}
@@ -880,8 +959,9 @@ const Works = () => {
                                                 rel="noreferrer" 
                                                 className="projectChatLink"
                                                 title="Discuss this hackathon project"
+                                                onClick={(e) => e.stopPropagation()}
                                             >
-                                                <WhatsAppIcon size={16} />
+                                                <WhatsAppIcon size={15} />
                                                 <span>Discuss</span>
                                             </a>
                                         </div>
@@ -938,6 +1018,12 @@ const Works = () => {
                                         }}
                                     >
                                         {selectedProject.categoryLabel}
+                                    </span>
+                                )}
+                                {selectedProject.isLiveFounder && (
+                                    <span className="liveProductionPill modalLivePill">
+                                        <span className="livePulseDot"></span>
+                                        <span>{selectedProject.statusBadge || "Live Production"}</span>
                                     </span>
                                 )}
                                 <span className="modalSubtitle">{selectedProject.name || selectedProject.subtitle}</span>
@@ -1023,6 +1109,28 @@ const Works = () => {
 
                             {/* Modal Actions */}
                             <div className="modalActionRow">
+                                {selectedProject.liveUrl && (
+                                    <a 
+                                        href={selectedProject.liveUrl}
+                                        target="_blank" 
+                                        rel="noreferrer" 
+                                        className="modalLiveBtn"
+                                    >
+                                        <ExternalLinkIcon size={18} />
+                                        <span>Launch Live Platform ↗</span>
+                                    </a>
+                                )}
+                                {selectedProject.githubUrl && (
+                                    <a 
+                                        href={selectedProject.githubUrl}
+                                        target="_blank" 
+                                        rel="noreferrer" 
+                                        className="modalGithubBtn"
+                                    >
+                                        <GitHubIcon size={18} />
+                                        <span>View GitHub Repository</span>
+                                    </a>
+                                )}
                                 <a 
                                     href={`https://wa.me/+2349159767637?text=${encodeURIComponent(selectedProject.inquiryText)}`}
                                     target="_blank" 
@@ -1030,7 +1138,7 @@ const Works = () => {
                                     className="modalPrimaryBtn"
                                 >
                                     <WhatsAppIcon size={18} />
-                                    <span>Discuss This Project on WhatsApp</span>
+                                    <span>Discuss on WhatsApp</span>
                                 </a>
                                 <button 
                                     type="button" 
