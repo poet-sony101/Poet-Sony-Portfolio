@@ -95,9 +95,9 @@ const commercialItems = [
         accentColor: "#f97316",
         image: FatRoosterImg,
         imageType: "web",
-        liveUrl: "https://instagram.com/fatrooster.ng",
+        liveUrl: "https://fatrooster.vercel.app/",
         summary: "High-performance digital storefront, interactive culinary menu, and automated multi-location order dispatch platform for Fat Rooster Lagos.",
-        description: "Architected and engineered the modern digital ordering platform for Fat Rooster (@fatrooster.ng), Lagos' premier culinary spot for crispy chicken & chips, spicy peppered wings, and wood-fired pizzas across Richmond Estate (Ikate Lekki) and Sol Beach (Elegushi Gate 2). Built with Next.js 16, React 19, TypeScript, and Tailwind CSS v4, the platform features instant menu filtering, real-time search, customizable spice-level selectors, an interactive slide-out cart drawer, and automated checkout routing directly to WhatsApp dispatch and third-party delivery partners (Mano & Glovo).",
+        description: "Architected and engineered the modern digital ordering platform for Fat Rooster (fatrooster.vercel.app), Lagos' premier culinary spot for crispy chicken & chips, spicy peppered wings, and wood-fired pizzas across Richmond Estate (Ikate Lekki) and Sol Beach (Elegushi Gate 2). Built with Next.js 16, React 19, TypeScript, and Tailwind CSS v4, the platform features instant menu filtering, real-time search, customizable spice-level selectors, an interactive slide-out cart drawer, and automated checkout routing directly to WhatsApp dispatch and third-party delivery partners (Mano & Glovo).",
         deliverables: [
             "Interactive digital menu with instant category filtering across signature chicken, wood-fired pizzas, platters, sides, and drinks",
             "Real-time food item search query matching with instant results",
@@ -188,9 +188,10 @@ const commercialItems = [
         accentColor: "#6366f1",
         image: ResumeMatcherImg,
         imageType: "web",
+        liveUrl: "https://resumematcherpro.vercel.app/",
         githubUrl: "https://github.com/poet-sony101/Resume-Matcher-Pro.git",
         summary: "Privacy-first desktop & web ATS reverse-engineering platform that analyzes candidate resumes against job descriptions, computes multi-dimensional match scores, and audits keyword gaps.",
-        description: "Architected and built Resume Matcher Pro, an enhanced, privacy-first alternative to resumematcher.fyi that runs with zero external cloud dependencies. Built with Node.js, Express, React, Vite, and Tailwind CSS, the platform reverse-engineers modern Applicant Tracking Systems (ATS) by ingesting multi-format resumes (PDF, DOCX) and Job Descriptions. Computes real-time multi-dimensional match scores across hard skills, soft skills, seniority alignment, and formatting health; features a smart semantic canonical mapper that resolves synonyms (e.g. k8s ↔ Kubernetes, Postgres ↔ PostgreSQL); audits formatting vulnerabilities; and generates high-converting bullet points following Google's XYZ formula (Accomplished [X] as measured by [Y] by doing [Z]).",
+        description: "Architected and built Resume Matcher Pro (resumematcherpro.vercel.app), an enhanced, privacy-first alternative to resumematcher.fyi that runs with zero external cloud dependencies. Built with Node.js, Express, React, Vite, and Tailwind CSS, the platform reverse-engineers modern Applicant Tracking Systems (ATS) by ingesting multi-format resumes (PDF, DOCX) and Job Descriptions. Computes real-time multi-dimensional match scores across hard skills, soft skills, seniority alignment, and formatting health; features a smart semantic canonical mapper that resolves synonyms (e.g. k8s ↔ Kubernetes, Postgres ↔ PostgreSQL); audits formatting vulnerabilities; and generates high-converting bullet points following Google's XYZ formula (Accomplished [X] as measured by [Y] by doing [Z]).",
         deliverables: [
             "Multi-format resume ingest engine parsing complex PDF layouts and Word documents (.docx) with 100% local data privacy",
             "Real-time multi-dimensional ATS scoring breakdown evaluating hard skills, soft skills, seniority, and formatting health",
@@ -753,7 +754,7 @@ const Works = () => {
                                                     </a>
                                                 )}
 
-                                                {project.githubUrl && !project.liveUrl && (
+                                                {project.githubUrl && (
                                                     <a 
                                                         href={project.githubUrl}
                                                         target="_blank" 
