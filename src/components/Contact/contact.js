@@ -18,23 +18,15 @@ const clientList = [
     { id: '04', name: 'Softlink.ai', services: 'Content Writing' },
     { id: '05', name: 'Born King Artistry', services: 'Computer Repairs' },
     { id: '06', name: 'Logo Knox', services: 'Website Development' },
-    { id: '07', name: 'Fubbox (Founder & CEO)', services: 'Grocery Subscription & E-Commerce Platform' },
-    { id: '08', name: 'Boucherie', services: 'Website Development' },
-    { id: '09', name: 'Fat Rooster', services: 'Digital Storefront & Online Ordering' },
-    { id: '10', name: 'Suf-Del Communications', services: 'Computer Repairs' },
-    { id: '11', name: 'Creative Minds Hub', services: 'Graphics & Video Editing' },
-    { id: '12', name: 'New Dawn Technologies', services: 'Content Writing & Computer Repairs' },
-    { id: '13', name: 'TechSavvy Solutions', services: 'Digital Marketing' },
-    { id: '14', name: 'Bright Future Academy', services: 'Graphics & Video Editing' },
-    { id: '15', name: 'Hedge Computers', services: 'E-Commerce & Dealership Web Portal' },
-    { id: '16', name: 'Amaoso Solar Technology', services: 'Industrial Luminaire & Solar Sizing Portal' },
-    { id: '17', name: "Ezeougu's J Portfolio", services: 'Personal Brand & Digital CV Portal' },
-    { id: '18', name: 'Available Tech (Founder & CEO)', services: 'Tech Sourcing & Device Catalog Platform' },
-    { id: '19', name: 'SabiTrade (Founder & CEO)', services: 'Vocational EdTech & Local Gig Marketplace' },
-    { id: '20', name: 'StudyDesk', services: 'Browser-Native Student Academic & CGPA Platform' },
-    { id: '21', name: 'Orda', services: 'Social Commerce & WhatsApp Storefront Platform' },
-    { id: '22', name: 'ReTweet', services: 'Microblogging & Social Feed Architecture' },
-    { id: '23', name: 'Resume Matcher Pro', services: 'Privacy-First ATS Optimization & Scoring Suite' }
+    { id: '07', name: 'Boucherie', services: 'Website Development' },
+    { id: '08', name: 'Fat Rooster', services: 'Digital Storefront & Online Ordering' },
+    { id: '09', name: 'Suf-Del Communications', services: 'Computer Repairs' },
+    { id: '10', name: 'Creative Minds Hub', services: 'Graphics & Video Editing' },
+    { id: '11', name: 'New Dawn Technologies', services: 'Content Writing & Computer Repairs' },
+    { id: '12', name: 'TechSavvy Solutions', services: 'Digital Marketing' },
+    { id: '13', name: 'Hedge Computers', services: 'E-Commerce & Dealership Web Portal' },
+    { id: '14', name: 'Amaoso Solar Technology', services: 'Industrial Luminaire & Solar Sizing Portal' },
+    { id: '15', name: "Ezeougu's J Portfolio", services: 'Personal Brand & Digital CV Portal' }
 ];
 
 const Contact = () => {
@@ -108,7 +100,7 @@ const Contact = () => {
                         Trusted by diverse <span className="gradient-text">brands & businesses</span>.
                     </h2>
                     <p className="sectionSubtitle">
-                        I've partnered with over 18 companies across commerce, tech, creative studios, and education to engineer solutions that make an impact.
+                        I've partnered with over 15 commercial brands, organizations, and businesses across commerce, engineering, and digital media to deliver impact.
                     </p>
                 </div>
 
@@ -127,7 +119,7 @@ const Contact = () => {
                     </div>
                 </div>
 
-                {/* Complete Clients Grid (1 to 18) */}
+                {/* Complete Clients Grid */}
                 <div className="clientsCompactGrid">
                     {clientList.map((client) => (
                         <div key={client.id} className="clientGridCard glass-card">
