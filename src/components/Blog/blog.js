@@ -11,6 +11,162 @@ import {
 
 const blogPosts = [
     {
+        id: 'reverse-engineering-the-ats-resume-matcher',
+        category: 'software',
+        categoryLabel: 'Developer Tools & SaaS',
+        title: 'Reverse-Engineering the ATS: Why Privacy-First Resume Matching Beats Cloud Scrapers',
+        date: 'November 22, 2026',
+        readTime: '6 min read',
+        thumb: 'https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=900&q=80',
+        excerpt: 'Most commercial resume scanners require sending your most sensitive career data to unknown cloud vector databases. How we engineered Resume Matcher Pro to run 100% locally with multi-format PDF/DOCX layout parsing, synonym-aware semantic scoring, and Google’s XYZ formula rewriter.',
+        content: `Every time a software engineer or student uploads their curriculum vitae to a modern AI resume scanner, they hand over their most intimate professional footprint: phone numbers, residential addresses, employment dates, internal team titles, and patent filings.
+
+Most of these tools are thin wrappers around cloud vector databases that store your data indefinitely on third-party servers. When building Resume Matcher Pro, our foundational mandate was zero-compromise client-side execution.
+
+### The Hidden Mechanics of Modern ATS Parsing
+Applicant Tracking Systems (Workday, Greenhouse, Lever, Taleo) do not view resumes the way human recruiters do. They execute deterministic document normalization pipelines:
+1. **Layout Flattening**: Multi-column CSS tables and decorative sidebars scramble reading sequences. A two-column layout often merges job titles from column A into company descriptions from column B.
+2. **Tokenization & Stop-word Stripping**: Text is tokenized into n-grams, discarding conversational filler while extracting hard technical skills and metric qualifiers.
+3. **Weight Density Scoring**: Rather than naive keyword counting, modern ATS algorithms score semantic density against the target Job Description (JD).
+
+### Engineering 100% Local Multi-Format Parsing
+To eliminate cloud dependencies, we coupled Node.js stream parsers with a reactive desktop interface:
+- **PDF Layout Extraction**: We utilize structured stream chunking through \`pdf-parse\` to reconstruct text coordinate lines and detect multi-column table failures before the candidate submits.
+- **Semantic DOCX Ingestion**: We parse Word documents using \`mammoth\` to preserve paragraph boundaries, headers, and bulleted hierarchies without stylistic distortion.
+
+### Synonym-Aware Canonical Mapping
+Traditional regex scanners fail when a resume lists \`Postgres\` while the job post requires \`PostgreSQL\`, or \`k8s\` instead of \`Kubernetes\`. Instead of spinning up heavy multi-gigabyte vector models, we engineered an in-memory canonical synonym registry:
+
+\`\`\`typescript
+const canonicalSkillMap: Record<string, string> = {
+    'k8s': 'Kubernetes',
+    'kube': 'Kubernetes',
+    'postgres': 'PostgreSQL',
+    'psql': 'PostgreSQL',
+    'ts': 'TypeScript',
+    'reactjs': 'React',
+    'nextjs': 'Next.js',
+    'aws': 'Amazon Web Services',
+    'gcp': 'Google Cloud Platform'
+};
+
+export function resolveCanonicalSkill(rawToken: string): string {
+    const normalized = rawToken.toLowerCase().trim();
+    return canonicalSkillMap[normalized] || rawToken;
+}
+\`\`\`
+
+### The Google XYZ Bullet Enhancer
+The greatest vulnerability on most candidate resumes is passive description (*"Responsible for maintaining backend APIs"*). 
+
+Resume Matcher Pro audits each bullet point against Google's legendary **XYZ Formula**:
+> *"Accomplished [X] as measured by [Y] by doing [Z]."*
+
+Our parser flags missing quantitative anchors (percentages, latency reductions, revenue impacts) and provides real-time restructuring prompts. When privacy, deep parsing, and mathematical rigor unite, candidates stop guessing and start getting interview callbacks.`
+    },
+    {
+        id: 'computer-village-sourcing-engine',
+        category: 'software',
+        categoryLabel: 'Systems & Architecture',
+        title: 'The Computer Village Sourcing Engine: Real-Time Pricing in an Informal Market',
+        date: 'November 2, 2026',
+        readTime: '5 min read',
+        thumb: 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=80',
+        excerpt: 'Ikeja’s Computer Village is Africa’s largest technology hub, but its pricing engine is hyper-volatile and completely informal. How Available Tech bridges informal street currency fluctuations into an Apple-inspired Next.js catalog with automated WhatsApp procurement routing.',
+        content: `If you step onto Otigba Street in Computer Village, Ikeja, you are standing at the beating heart of West Africa's technology retail market. Over $2 billion in computer hardware, smartphones, and micro-electronics cycles through this dense square kilometer every year.
+
+Yet, despite this sheer commercial volume, the entire market runs on an informal, hyper-dynamic pricing matrix driven by parallel exchange rate swings, customs clearance delays, and daily supply shifts.
+
+### Why Off-The-Shelf E-Commerce Fails in Computer Village
+Standard platforms like Shopify or WooCommerce assume static inventory counts, fixed wholesale costs, and automated gateway checkout. In Computer Village, this model collapses within four hours:
+1. **Hyper-Volatile Replacement Cost**: A MacBook Pro M3 Max priced at ₦3,800,000 in the morning can spike to ₦4,100,000 by 2:00 PM if parallel foreign exchange rates surge.
+2. **Grade Distinction Nuance**: In pre-owned devices, a pristine UK-used machine (100% battery health, zero cycle count, spotless chassis) commands a completely different value than standard Grade B units. Static dropdowns cannot capture this nuance.
+3. **Trust & Inspection Culture**: Nigerian tech buyers do not blindly enter debit card credentials into a cart for a high-value laptop; they demand physical inspection, serial number verification, and escrow confidence.
+
+### The Architecture Behind Available Tech
+When founding and engineering Available Tech (\`available-tech.vercel.app\`), I designed the platform to mirror physical retail realities while delivering an Apple-inspired, low-latency web experience.
+
+\`\`\`typescript
+// Structured WhatsApp Procurement Manifest
+export function generateDeviceInquiryPayload(device: DeviceSpec, marketRate: number) {
+    const timestamp = new Date().toLocaleDateString('en-NG');
+    return [
+        '*AVAILABLE TECH — HARDWARE PROCUREMENT MANIFEST*',
+        '📅 Date: ' + timestamp,
+        '💻 Model: ' + device.brand + ' ' + device.name,
+        '⚙️ Specs: ' + device.processor + ' | ' + device.ram + ' | ' + device.storage,
+        '✨ Condition: ' + device.condition + ' (' + device.batteryHealth + '% Battery Health)',
+        '🏷️ Indicative Floor Price: ₦' + marketRate.toLocaleString(),
+        '🔍 Serial Verification Requested: Yes',
+        '📍 Showroom: Computer Village Ikeja / Nationwide Insured Dispatch'
+    ].join('\n');
+}
+\`\`\`
+
+### Decoupling Price Discovery from Final Procurement
+Instead of forcing payment upfront, Available Tech operates as a real-time discovery and procurement engine:
+- **Reactive Catalog Alignment**: The Next.js 16 storefront updates product catalogs and verified availability states with sub-second response times.
+- **Zero-Config Persistence**: State is preserved across client sessions using lightweight cloud storage persistence, ensuring zero latency on mobile browsers.
+- **Automated WhatsApp Routing**: Selecting a device generates a structured, cryptographic specification payload sent directly to our retail dispatch floor on WhatsApp.
+
+By bridging digital elegance with street-level market realities, we turn the chaos of informal procurement into predictable commercial velocity.`
+    },
+    {
+        id: 'building-for-the-street-offline-first',
+        category: 'software',
+        categoryLabel: 'Software & Architecture',
+        title: 'Building for the Street: Why African Web Apps Must Be Offline-First',
+        date: 'October 14, 2026',
+        readTime: '6 min read',
+        thumb: 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=900&q=80',
+        excerpt: 'Silicon Valley designs for continuous 5G gigabit fiber. In Lagos, building for real users means designing for intermittent 3G, battery exhaustion, and abrupt data drops. How we architected SabiTrade with aggressive Service Worker caching and WhatsApp telemetry.',
+        content: `Most web software today is designed inside air-conditioned Silicon Valley offices on continuous, high-speed gigabit Wi-Fi. Engineers build monolithic single-page applications that download 15 megabytes of JavaScript before rendering a single button.
+
+Then that application meets the real world in Lagos, Nairobi, or Accra: intermittent 3G cell towers, sudden data subscription expirations, crowded cellular bandwidth, and aggressive battery saver throttles.
+
+### The Reality of the African Mobile Web
+When building SabiTrade (\`sabi-trade.vercel.app\`), our mission was educating young vocational apprentices—phone repair technicians, electricians, solar installers, and fashion designers. 
+
+These users do not sit in corporate offices with fiber broadband; they work in bustling roadside workshops, under corrugated aluminum roofs where cell reception drops in an instant. If an educational lesson or diagnostic reference requires an active 5-second network request to turn the page, the platform is dead on arrival.
+
+### The 3 Pillars of Street-Resilient Architecture
+
+#### 1. Cache-First Service Worker Routing
+A user should only download the application shell and core trade curriculum once. Subsequent visits must render in zero milliseconds—even in Airplane Mode.
+
+\`\`\`javascript
+// Service Worker Cache-First Protocol
+self.addEventListener('fetch', (event) => {
+    const { request } = event;
+    
+    // Static assets & curriculum modules: Cache First, Network Fallback
+    if (request.url.includes('/curriculum/') || request.destination === 'script') {
+        event.respondWith(
+            caches.match(request).then((cachedResponse) => {
+                if (cachedResponse) return cachedResponse;
+                return fetch(request).then((networkResponse) => {
+                    const clonedResponse = networkResponse.clone();
+                    caches.open('sabitrade-v1').then((cache) => cache.put(request, clonedResponse));
+                    return networkResponse;
+                });
+            })
+        );
+    }
+});
+\`\`\`
+
+#### 2. Dual-Lingual English & Pidgin Audio-Visual Delivery
+Text alone is insufficient. Many of the most brilliant craftsmen in West Africa think and execute fluidly in Nigerian Pidgin English. SabiTrade encodes bite-sized audio and visual cues that run directly from indexed browser storage without pinging external media CDN servers.
+
+#### 3. WhatsApp as an Asynchronous Telemetry Layer
+Building complex real-time WebSocket chat and custom client notification portals consumes excessive background data and phone RAM. 
+
+Instead, SabiTrade leverages what every African phone already has: WhatsApp. When an apprentice completes an electrical troubleshooting exam, their verified credential certificate and portfolio gig profile are encoded into a lightweight payload that opens WhatsApp in one tap.
+
+### Build for Constraints, Win Everywhere
+When you design software that performs flawlessly in an Ikeja workshop under a failing 3G network, your application will feel blazing fast anywhere on Earth. Constraints are not limitations—they are the greatest architectural teachers.`
+    },
+    {
         id: 'multi-tenant-architecture',
         category: 'software',
         categoryLabel: 'Software & Architecture',
