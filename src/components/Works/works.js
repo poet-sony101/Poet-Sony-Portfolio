@@ -21,6 +21,7 @@ import StudyDeskImg from '../../assets/studydesk.png';
 import OrdaImg from '../../assets/orda.png';
 import RetweetImg from '../../assets/retweet.png';
 import ResumeMatcherImg from '../../assets/resume-matcher.png';
+import EyeAnimationImg from '../../assets/eye-animation.png';
 import { 
     SparklesIcon, 
     ArrowUpRightIcon, 
@@ -224,6 +225,30 @@ const commercialItems = [
         ],
         tags: ["JavaScript (ES6+)", "HTML5", "CSS3", "EdTech", "Offline-First", "Academic Tooling", "Client-Side SaaS"],
         inquiryText: "Hi Poet Sony, I saw StudyDesk in your portfolio and would like to build an educational web application!"
+    },
+    {
+        id: "comm-eyeanimation",
+        title: "Eye Animation Studio Pro — Interactive Biomechanical Eye Physics Engine",
+        subtitle: "Pure HTML5, CSS3 3D Parallax, Spring-Damped Lerp Physics & Web Audio Synthesizer",
+        category: "web",
+        categoryLabel: "Creative Engineering • Interactive Physics",
+        accentColor: "#a855f7",
+        image: EyeAnimationImg,
+        imageType: "web",
+        liveUrl: "https://css-eye-animation-development.vercel.app/",
+        githubUrl: "https://github.com/poet-sony101/CSS-Eye-Animation-Development.git",
+        summary: "Zero-dependency interactive eye animation studio featuring spring-damped lerp physics, 3D corneal counter-parallax, micro-saccades, 4 character modes, and a Web Audio synthesizer.",
+        description: "Engineered Eye Animation Studio Pro (css-eye-animation-development.vercel.app), a zero-dependency interactive CSS3 & Vanilla JavaScript biomechanical eye studio built with Applied Physics realism. Replaces robotic snapping with spring-damped inertia tracking, counter-parallax specular corneal glints, physiological micro-saccades, proximity-triggered pupil dilation, anatomical eyelid droop, and full 3D perspective head rigs. Features four distinct character modes (Duo Pro: Kai & Maya, Cyber Mecha Oculus with HUD lock-on reticles, Mystic Feline with slit pupils, and Minimalist Modern), an interactive studio dock with expressive triggers (Blink, Wink, Look Together, Surprise!), custom iris tinting, Warm/Midnight theme switching, and a procedural Web Audio API sound synthesizer.",
+        deliverables: [
+            "Spring-damped lerp ocular tracking engine with physiological micro-saccades and proximity-based pupil dilation",
+            "Multi-layer 3D corneal optics with counter-parallax specular glints and anatomical upper-eyelid tracking",
+            "3D perspective character head rigs (Kai & Maya) rotating smoothly on X/Y axes in response to pointer vectors",
+            "Four switchable interactive modes: Duo Pro, Cyber Mecha Oculus (HUD reticle + coordinates), Mystic Feline, and Minimalist",
+            "Interactive Studio Dock with expressive animation triggers (Blink, Wink, Look Together, Surprise!) and real-time physics sliders",
+            "Zero-dependency procedural Web Audio API sound synthesizer and Warm Daylight / Midnight Dark theme engine"
+        ],
+        tags: ["JavaScript (ES6+)", "CSS3 3D Transforms", "HTML5", "Web Audio API", "Biomechanical Physics", "Creative Coding", "Zero-Dependency"],
+        inquiryText: "Hi Poet Sony, I saw Eye Animation Studio Pro in your portfolio and loved the interactive physics and animation engineering!"
     },
     {
         id: "comm-ezeougu",
