@@ -361,25 +361,37 @@
     }
     .navbar {
         padding: 0.4rem 0.75rem;
+        gap: 0.5rem;
     }
     .logo {
-        height: 1.85rem;
+        width: 1.95rem;
+        height: 1.95rem;
     }
     .brandName {
         font-size: 0.92rem;
     }
     .brandRole {
-        font-size: 0.62rem;
+        font-size: 0.6rem;
     }
     .navActions {
         gap: 0.4rem;
     }
     .cvPillBtn {
-        padding: 0.35rem 0.6rem;
+        padding: 0.38rem 0.65rem;
         font-size: 0.75rem;
     }
     .mobileMenuToggle {
-        padding: 0.35rem;
+        padding: 0.42rem;
+    }
+    .mobileDrawer {
+        padding: 1rem;
+        border-radius: 1.25rem;
+    }
+    .mobileNavItem {
+        padding: 0.8rem 1rem;
+        min-height: 44px;
+        display: flex;
+        align-items: center;
     }
 }
 
@@ -389,7 +401,14 @@
         padding: 0 0.5rem;
     }
     .navbar {
-        padding: 0.35rem 0.6rem;
+        padding: 0.35rem 0.55rem;
+    }
+    .logo {
+        width: 1.8rem;
+        height: 1.8rem;
+    }
+    .brandName {
+        font-size: 0.86rem;
     }
     .brandRole {
         display: none;
@@ -398,6 +417,6 @@
         display: none;
     }
     .cvPillBtn {
-        padding: 0.38rem;
+        padding: 0.42rem;
     }
 }

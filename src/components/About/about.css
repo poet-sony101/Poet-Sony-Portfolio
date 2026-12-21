@@ -405,6 +405,7 @@
     display: flex;
     flex-direction: column;
     flex-grow: 1;
+    min-width: 0;
 }
 
 .credentialTitleRow {
@@ -446,9 +447,16 @@
 .credentialMeta {
     display: flex;
     align-items: center;
-    gap: 0.8rem;
+    flex-wrap: wrap;
+    column-gap: 0.55rem;
+    row-gap: 0.3rem;
     font-size: 0.78rem;
     color: var(--text-muted);
+    line-height: 1.45;
+}
+
+.credentialMeta > span:first-child {
+    white-space: nowrap;
 }
 
 .credentialSociety {
@@ -523,19 +531,62 @@
         padding: 5.5rem 1rem 3.5rem;
     }
 
+    .aboutBackNav {
+        margin-bottom: 2rem;
+    }
+
     .aboutHero {
         flex-direction: column;
-        align-items: flex-start;
-        gap: 2rem;
+        align-items: center;
+        text-align: center;
+        gap: 1.75rem;
+        margin-bottom: 2.5rem;
+    }
+
+    .aboutHeroText {
+        align-items: center;
+    }
+
+    .aboutSubtitle {
+        font-size: 0.98rem;
     }
 
     .aboutStatsGrid {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.85rem;
+        margin-bottom: 2.5rem;
+    }
+
+    .statCard {
+        padding: 1rem 1.1rem;
+        min-width: 0;
+    }
+
+    .statCardValue {
+        font-size: 1rem;
+    }
+
+    .aboutSectionDivider {
+        margin: 2.75rem 0;
     }
 
     .aboutTechGrid {
-        grid-template-columns: repeat(3, 1fr);
-        gap: 0.85rem;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 0.75rem;
+    }
+
+    .techItemCard {
+        padding: 1rem 0.45rem;
+        min-width: 0;
+    }
+
+    .aboutCtaBox {
+        padding: 1.75rem 1.25rem;
+        gap: 1.5rem;
+    }
+
+    .aboutCtaTitle {
+        font-size: 1.45rem;
     }
 
     .aboutCtaActions {
@@ -543,8 +594,40 @@
         width: 100%;
     }
 
-    .aboutCtaActions a {
+    .aboutCtaActions a,
+    .aboutCtaActions button {
         width: 100%;
         justify-content: center;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .credentialCard {
+        padding: 1.1rem;
+        gap: 0.85rem;
+    }
+
+    .credentialIconBox {
+        width: 2.25rem;
+        height: 2.25rem;
+    }
+
+    .credentialTitle {
+        font-size: 0.96rem;
+    }
+
+    .storyParagraph {
+        font-size: 0.95rem;
+        line-height: 1.75;
+    }
+}
+
+@media screen and (max-width: 360px) {
+    .aboutStatsGrid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .aboutTechGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }

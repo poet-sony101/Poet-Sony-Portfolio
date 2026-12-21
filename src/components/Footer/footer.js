@@ -34,7 +34,7 @@ const Footer = ({ currentView = 'home', onNavigate }) => {
                             <span className="footerBrandTitle">Oluwaniyi Amao (Poet Sony)</span>
                         </div>
                         <p className="footerTagline">
-                            Full-Stack Developer, Writer & Tech Generalist proficient in React, Next.js, and Node.js. University of Lagos (UNILAG) Applied Physics with Electronics scholar.
+                            Full-Stack Developer, Founder &amp; CEO, Writer &amp; Tech Generalist proficient in React, Next.js, and Node.js. University of Lagos (UNILAG) Applied Physics with Electronics scholar &amp; newly inducted JCIN UNILAG member.
                         </p>
                     </div>
 

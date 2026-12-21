@@ -312,6 +312,8 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.75rem;
     margin-bottom: 1.5rem;
 }
 
@@ -609,6 +611,8 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
     margin-bottom: 0.85rem;
 }
 
@@ -723,7 +727,8 @@
 /* Responsiveness */
 @media screen and (max-width: 960px) {
     .eduCardsGrid, .venturesGrid, .storyPillars {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1.5rem;
     }
 
     .storyCard {
@@ -736,8 +741,23 @@
         padding: 4rem 1rem;
     }
 
+    .expTabSwitcher {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.55rem;
+        margin-bottom: 2.25rem;
+        width: 100%;
+    }
+
+    .expTabBtn {
+        width: 100%;
+        justify-content: center;
+        padding: 0.72rem 1rem;
+        font-size: 0.84rem;
+    }
+
     .timelineItem {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
     }
 
     .timelineNode {
@@ -745,7 +765,50 @@
     }
 
     .timelineCard, .eduCard, .ventureCard {
-        padding: 1.5rem;
+        padding: 1.35rem;
+        min-width: 0;
+    }
+
+    .timelineRole, .eduDegree {
+        font-size: 1.12rem;
+    }
+
+    .ventureName {
+        font-size: 1.35rem;
+    }
+
+    .ventureBadge, .ventureStatus {
+        font-size: 0.68rem;
+        padding: 0.22rem 0.6rem;
+    }
+
+    .eduStatusBadges {
+        justify-content: flex-start;
+    }
+
+    .eduGradeBadge, .eduStatusBadge {
+        white-space: normal;
+        font-size: 0.7rem;
+    }
+
+    .storyCard {
+        padding: 1.5rem 1.2rem;
+        min-width: 0;
+    }
+
+    .storyBody {
+        font-size: 0.94rem;
+        line-height: 1.72;
+        margin-bottom: 2rem;
+    }
+
+    .storyPillars {
+        padding-top: 1.75rem;
+        gap: 1rem;
+    }
+
+    .pillarItem {
+        padding: 1.2rem;
     }
 
     .expSubFilterBar {
@@ -759,6 +822,11 @@
         justify-content: flex-start;
     }
 
+    .filterPillBtn {
+        font-size: 0.76rem;
+        padding: 0.4rem 0.8rem;
+    }
+
     .expScopeBadge {
         text-align: center;
         justify-content: center;
@@ -768,6 +836,10 @@
     .resumeBanner {
         flex-direction: column;
         text-align: center;
-        padding: 1.75rem 1.25rem;
+        padding: 1.5rem 1.2rem;
+    }
+
+    .resumeBanner .btn-primary {
+        width: 100%;
     }
 }

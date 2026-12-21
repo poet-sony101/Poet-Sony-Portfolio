@@ -178,19 +178,47 @@
         left: 50%;
         transform: translateX(-50%);
         right: auto;
-        bottom: 0.6rem;
+        bottom: 1rem;
         width: auto;
-        max-width: calc(100vw - 2rem);
+        max-width: calc(100% - 1.5rem);
         justify-content: center;
-        padding: 0.28rem 0.4rem 0.28rem 0.75rem;
+        gap: 0.5rem;
+        padding: 0.3rem 0.45rem 0.3rem 0.75rem;
+        box-sizing: border-box;
     }
 
     .physicsHudOrg, .physicsHudDivider {
         display: none;
     }
 
+    .physicsActiveLabel {
+        font-size: 0.7rem;
+    }
+
     .modeTabBtn {
-        padding: 0.2rem 0.5rem;
+        padding: 0.24rem 0.52rem;
+        font-size: 0.7rem;
+        gap: 0.22rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .physicsHudBadge {
+        padding: 0.26rem 0.35rem 0.26rem 0.6rem;
+        gap: 0.45rem;
+    }
+
+    .physicsActiveLabel {
+        display: none;
+    }
+
+    .physicsModeSelector {
+        gap: 0.18rem;
+        padding: 0.15rem;
+    }
+
+    .modeTabBtn {
+        padding: 0.26rem 0.58rem;
         font-size: 0.7rem;
     }
 }

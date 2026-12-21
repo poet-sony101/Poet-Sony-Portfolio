@@ -31,6 +31,15 @@ const techStack = [
 
 const certificates = [
     {
+        title: "Inducted Member — Junior Chamber International Nigeria",
+        acronym: "JCIN",
+        standing: "Newly Inducted",
+        institution: "JCIN UNILAG",
+        location: "University of Lagos, Nigeria",
+        year: "2026",
+        skills: "Youth Leadership, Entrepreneurship, Civic Impact, Public Speaking"
+    },
+    {
         title: "MacBook Hardware Engineering & Repairs Apprenticeship",
         acronym: "Cert",
         standing: "Active Apprenticeship",
@@ -65,7 +74,7 @@ const education = [
         status: "In Progress",
         institution: "University of Lagos (UNILAG)",
         period: "2025 — 2029",
-        society: "National Association of Physics Students (NAPS)",
+        society: "JCIN UNILAG (Inducted Member) • National Association of Physics Students (NAPS)",
         focus: "Electromagnetism, Quantum Mechanics, Electronics Circuit Analysis"
     },
     {
@@ -190,7 +199,7 @@ const About = ({ onBack, onNavigate }) => {
                                 Beyond the terminal, I am popularly known as <span className="storyPoet">Poet Sony</span>. Writing poetry, delivering spoken word, and engaging in public speaking are not hobbies separated from my code—they are the human foundation of my engineering craft. They instill deep emotional intelligence, acute empathy for the end-user, and the rare ability to articulate complex technical architectures to stakeholders with clarity, charisma, and passion.
                             </p>
                             <p className="storyParagraph">
-                                As an entrepreneurial builder, I am the <strong>Founder &amp; CEO</strong> of <strong>Available Tech</strong> (Computer Village's premier consumer electronics sourcing and Apple-style catalog platform) and <strong>Fubbox</strong> (Nigeria's staple grocery and kitchen essential subscription service). Steering these ventures from inception taught me that real technology must create tangible economic value—uniting business operations, supply chain logistics, and production-grade software into seamless user journeys.
+                                As an entrepreneurial builder and newly inducted member of <strong>JCIN UNILAG (Junior Chamber International Nigeria)</strong>, I am the <strong>Founder &amp; CEO</strong> of <strong>Available Tech</strong> (Computer Village's premier consumer electronics sourcing and Apple-style catalog platform), <strong>SabiTrade</strong> (Nigeria's mobile-first vocational education and local trade gig marketplace), and <strong>Fubbox</strong> (Nigeria's staple grocery and kitchen essential subscription service). Steering these ventures from inception taught me that real technology must create tangible economic value—uniting business operations, supply chain logistics, leadership, and production-grade software into seamless user journeys.
                             </p>
                             <p className="storyParagraph">
                                 I have had the privilege of collaborating with startups and forward-thinking businesses across <strong>Nigeria, the United Kingdom, and the United States</strong>. Whether optimizing enterprise platforms or building zero-to-one products, I thrive in fast-paced environments where the engineering bar is high and the mission truly matters.
@@ -231,7 +240,7 @@ const About = ({ onBack, onNavigate }) => {
                         <div className="credentialCol">
                             <div className="credentialCategoryTitle">
                                 <BadgeCheckIcon size={18} />
-                                <span>Certifications</span>
+                                <span>Certifications &amp; Inductions</span>
                             </div>
                             <div className="credentialList">
                                 {certificates.map((cert, idx) => (

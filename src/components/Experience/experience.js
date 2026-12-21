@@ -14,6 +14,19 @@ import {
 
 const experiences = [
     {
+        id: 'jcin-unilag',
+        role: "Inducted Member",
+        company: "Junior Chamber International Nigeria (JCIN UNILAG)",
+        location: "University of Lagos, Nigeria",
+        flag: "🇳🇬",
+        country: "Nigeria",
+        period: "Dec 2026 — Present",
+        type: "Leadership & Civic Impact",
+        category: "creative",
+        description: "Newly inducted active member of Junior Chamber International Nigeria, University of Lagos (JCIN UNILAG) — a premier global youth leadership organization dedicated to developing enterprising young leaders, civic responsibility, community impact projects, and high-impact public speaking.",
+        skills: ["Leadership Development", "Civic Impact", "Entrepreneurship", "Public Speaking", "Community Initiatives"]
+    },
+    {
         id: 'fatrooster',
         role: "Senior Web Developer",
         company: "Fat Rooster",
@@ -234,9 +247,9 @@ const educationList = [
         statusClass: "statusProgress",
         accentClass: "physicsAccent",
         iconType: "grad",
-        activities: "National Association of Physics Students (NAPS - Physics), Physical & Earth Science Students' Association (PESSA)",
+        activities: "Junior Chamber International Nigeria (JCIN UNILAG — Inducted Member), National Association of Physics Students (NAPS - Physics), Physical & Earth Science Students' Association (PESSA)",
         description: "Pursuing rigorous academic training in Applied Physics with Electronics at UNILAG, synthesizing mathematical modelling, semiconductor physics, signal processing, and computational logic. This analytical foundation provides a distinct first-principles edge in software architecture, algorithm efficiency, and system design.",
-        skills: ["Applied Physics", "Electronics Engineering", "Mathematical Modelling", "Computational Logic", "NAPS Member"]
+        skills: ["Applied Physics", "Electronics Engineering", "Mathematical Modelling", "Computational Logic", "JCIN UNILAG Member", "NAPS Member"]
     },
     {
         id: 'unilag-eee',
@@ -420,7 +433,7 @@ const Experience = () => {
                                     className={`filterPillBtn ${filterCategory === 'creative' ? 'active' : ''}`}
                                     onClick={() => setFilterCategory('creative')}
                                 >
-                                    Growth & Media ({counts.creative})
+                                    Leadership, Growth &amp; Media ({counts.creative})
                                 </button>
                             </div>
 
@@ -570,8 +583,8 @@ const Experience = () => {
                                     my focus remains unwavering: <strong>fast, scalable, resilient software wrapped in intuitive, pixel-perfect user interfaces</strong>.
                                 </p>
                                 <p>
-                                    Beyond the terminal, I am popularly known as <strong>Poet Sony</strong>. 
-                                    Writing poetry, public speaking, and literary expression are not separate from my engineering—they are the human bridge to it. 
+                                    Beyond the terminal, I am popularly known as <strong>Poet Sony</strong> and am a newly inducted member of <strong>Junior Chamber International Nigeria (JCIN UNILAG)</strong>. 
+                                    Writing poetry, public speaking, civic leadership, and literary expression are not separate from my engineering—they are the human bridge to it. 
                                     They instill deep emotional intelligence, sharp communicative empathy, and the ability to articulate complex technical architectures to any audience with resonance and clarity.
                                 </p>
                             </div>
